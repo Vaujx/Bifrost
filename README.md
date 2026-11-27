@@ -9,7 +9,7 @@ This repository (`vaujx/Bifrost`) is a plain static site. No build step, no depe
 
 ## Come Visit
 
- `https://vaujx.github.io/Bifrost/`
+ https://vaujx.github.io/Bifrost/
 
 ## Latest releases update themselves
 
