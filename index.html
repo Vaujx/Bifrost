@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bifröst: send files and text between your laptop and phone</title>
+<meta name="description" content="Bifröst moves files and clipboard text between your Windows laptop and Android phone over your own Wi-Fi. No account, no cloud, no cable. Free and open source.">
+<meta name="theme-color" content="#07080d">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bifröst: cross the bridge between your laptop and phone">
+<meta property="og:description" content="Send files and text between Windows and Android over your own Wi-Fi. Free and open source.">
+<meta property="og:image" content="assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#download">Skip to downloads</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Bifröst home">
+      <img src="assets/icon.png" width="36" height="36" alt="">
+      <span>Bifröst</span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#download">Download</a>
+      <a href="#how">How it works</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#demo">Demo</a>
+      <a href="#faq">Help</a>
+    </nav>
+    <a class="btn ghost gh" href="https://github.com/vaujx" target="_blank" rel="noopener">
+      <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>GitHub</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero wrap">
+  <h1>Cross the bridge between your laptop and your phone.</h1>
+  <p class="lead">Bifröst sends files and clipboard text between Windows and Android over your own Wi-Fi. No account, no cloud, no cable.</p>
+
+  <div class="cta-row">
+    <a class="btn primary" data-cta="android" href="https://github.com/vaujx/Bifrost-android/releases/latest">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span data-label>Download for Android</span>
+    </a>
+    <a class="btn primary" data-cta="pc" href="https://github.com/vaujx/Bifrost-pc/releases/latest">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 19.5h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span data-label>Download for Windows</span>
+    </a>
+  </div>
+  <p class="fine" id="hero-fine">Free and open source. Needs Android 10 or newer and Windows 10 or 11.</p>
+
+  <figure class="scene" aria-label="Animated rainbow bridge between a laptop and a phone">
+    <svg id="scene" viewBox="0 0 720 190" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="bridge" gradientUnits="userSpaceOnUse" x1="160" y1="0" x2="560" y2="0">
+          <stop offset="0" stop-color="#e5585f"/><stop offset=".2" stop-color="#f2a65a"/><stop offset=".4" stop-color="#e8d76a"/>
+          <stop offset=".6" stop-color="#6fd3a0"/><stop offset=".8" stop-color="#5ab0e8"/><stop offset="1" stop-color="#8a7bea"/>
+        </linearGradient>
+        <radialGradient id="core"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#b9a8ff" stop-opacity=".5"/><stop offset="1" stop-color="#b9a8ff" stop-opacity="0"/></radialGradient>
+        <filter id="blur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+      </defs>
+      <path class="ghost" d="M162 106C262 -6 458 -6 558 106"/>
+      <path class="glow" d="M162 92C262 -18 458 -18 558 92" filter="url(#blur)"/>
+      <path class="arc" id="arc" d="M162 92C262 -18 458 -18 558 92"/>
+      <path class="dots" d="M162 92C262 -18 458 -18 558 92"/>
+
+      <g id="portalL">
+        <circle class="ring-o" cx="100" cy="92" r="60"/>
+        <g class="ring spin" id="ringL"></g>
+        <circle class="ring-i" cx="100" cy="92" r="36"/>
+        <circle class="core" cx="100" cy="92" r="28" fill="url(#core)"/>
+        <g class="icon"><rect x="89" y="84" width="22" height="14" rx="1.5"/><path d="M85 102H115"/></g>
+      </g>
+      <g id="portalR">
+        <circle class="ring-o" cx="620" cy="92" r="60"/>
+        <g class="ring spin rev" id="ringR"></g>
+        <circle class="ring-i" cx="620" cy="92" r="36"/>
+        <circle class="core" cx="620" cy="92" r="28" fill="url(#core)"/>
+        <g class="icon"><rect x="614" y="81" width="12" height="22" rx="2.5"/><path d="M618 99H622"/></g>
+      </g>
+      <g id="flyers"></g>
+    </svg>
+    <div class="scene-labels"><span><b>Laptop</b><i>Midgard</i></span><span><b>Phone</b><i>Asgard</i></span></div>
+  </figure>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section id="download" class="wrap sect">
+  <div class="sect-head">
+    <h2>Download</h2>
+    <p>You need both. This page always links the newest release from each repository.</p>
+  </div>
+
+  <div class="dl-grid">
+
+    <article class="panel dl" data-kind="android">
+      <div class="dl-top">
+        <div class="dl-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
+        <div>
+          <h3>Bifröst for Android</h3>
+          <p class="req">Android 10 or newer. Installs from an APK file.</p>
+        </div>
+        <span class="chip" data-slot="version">Loading…</span>
+      </div>
+      <p class="match" hidden>This looks like the one for your device.</p>
+      <dl class="stats">
+        <div><dt>Released</dt><dd data-slot="date">…</dd></div>
+        <div><dt>File size</dt><dd data-slot="size">…</dd></div>
+        <div><dt>Downloads</dt><dd data-slot="downloads">…</dd></div>
+      </dl>
+      <a class="btn primary wide" data-slot="btn" href="https://github.com/vaujx/Bifrost-android/releases/latest">Download APK</a>
+      <p class="status" data-slot="status" role="status"></p>
+      <details class="notes" data-slot="notes-box" hidden>
+        <summary>What's new in this version</summary>
+        <div data-slot="notes"></div>
+      </details>
+      <details class="notes" data-slot="others-box" hidden>
+        <summary>Other files in this release</summary>
+        <ul data-slot="others"></ul>
+      </details>
+      <div class="dl-foot">
+        <a class="star" data-star="android" href="https://github.com/vaujx/Bifrost-android" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+          <span>Star on GitHub</span><b data-count>·</b>
+        </a>
+        <a class="textlink" href="https://github.com/vaujx/Bifrost-android/releases" target="_blank" rel="noopener">All releases</a>
+        <a class="textlink" href="https://github.com/vaujx/Bifrost-android" target="_blank" rel="noopener">Source code</a>
+      </div>
+    </article>
+
+    <article class="panel dl" data-kind="pc">
+      <div class="dl-top">
+        <div class="dl-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.8"/><path d="M2 19.5h20"/></svg></div>
+        <div>
+          <h3>Bifröst for Windows</h3>
+          <p class="req">Windows 10 or 11. Runs from the system tray.</p>
+        </div>
+        <span class="chip" data-slot="version">Loading…</span>
+      </div>
+      <p class="match" hidden>This looks like the one for your device.</p>
+      <dl class="stats">
+        <div><dt>Released</dt><dd data-slot="date">…</dd></div>
+        <div><dt>File size</dt><dd data-slot="size">…</dd></div>
+        <div><dt>Downloads</dt><dd data-slot="downloads">…</dd></div>
+      </dl>
+      <a class="btn primary wide" data-slot="btn" href="https://github.com/vaujx/Bifrost-pc/releases/latest">Download for Windows</a>
+      <p class="status" data-slot="status" role="status"></p>
+      <details class="notes" data-slot="notes-box" hidden>
+        <summary>What's new in this version</summary>
+        <div data-slot="notes"></div>
+      </details>
+      <details class="notes" data-slot="others-box" hidden>
+        <summary>Other files in this release</summary>
+        <ul data-slot="others"></ul>
+      </details>
+      <div class="dl-foot">
+        <a class="star" data-star="pc" href="https://github.com/vaujx/Bifrost-pc" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+          <span>Star on GitHub</span><b data-count>·</b>
+        </a>
+        <a class="textlink" href="https://github.com/vaujx/Bifrost-pc/releases" target="_blank" rel="noopener">All releases</a>
+        <a class="textlink" href="https://github.com/vaujx/Bifrost-pc" target="_blank" rel="noopener">Source code</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how" class="wrap sect">
+  <div class="sect-head">
+    <h2>Pair once, then just send</h2>
+    <p>Setup takes about a minute. After that the phone stays paired.</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <span class="rune" data-rune="i" aria-hidden="true"></span>
+      <h3>Install both apps</h3>
+      <p>Put Bifröst on your Windows laptop and on your Android phone. Join the same Wi-Fi network on both.</p>
+    </li>
+    <li>
+      <span class="rune" data-rune="th" aria-hidden="true"></span>
+      <h3>Show the pairing code</h3>
+      <p>Right-click the Bifröst tray icon on the laptop and choose “Pair a phone”. A QR code appears.</p>
+    </li>
+    <li>
+      <span class="rune" data-rune="a" aria-hidden="true"></span>
+      <h3>Scan it with the phone</h3>
+      <p>Open Bifröst on the phone and tap “Scan QR code”. The bridge lights up and you're connected.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features" class="wrap sect">
+  <div class="sect-head">
+    <h2>Built to stay out of the way</h2>
+  </div>
+  <div class="feat">
+    <div class="f big">
+      <span class="rune" data-rune="o" aria-hidden="true"></span>
+      <h3>Nothing leaves your network</h3>
+      <p>Files travel straight from one device to the other over your Wi-Fi. There is no server in the middle, no account to make, and nothing to upload to a cloud.</p>
+    </div>
+    <div class="f">
+      <span class="rune" data-rune="a" aria-hidden="true"></span>
+      <h3>Clipboard that follows you</h3>
+      <p>Copy text on the laptop and it lands on your phone's clipboard. Send the phone's clipboard back with one tap.</p>
+    </div>
+    <div class="f">
+      <span class="rune" data-rune="f" aria-hidden="true"></span>
+      <h3>Share from any app</h3>
+      <p>Pick Bifröst in Android's Share menu to send a photo, a PDF or a link straight to the laptop.</p>
+    </div>
+    <div class="f">
+      <span class="rune" data-rune="t" aria-hidden="true"></span>
+      <h3>Locked to your laptop</h3>
+      <p>The phone remembers your laptop's own certificate and refuses to talk to anything else on the network.</p>
+    </div>
+    <div class="f">
+      <span class="rune" data-rune="s" aria-hidden="true"></span>
+      <h3>Works in the background</h3>
+      <p>A quiet notification keeps the link alive, so arrivals reach you even when the app is closed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section id="screens" class="wrap sect">
+  <div class="sect-head">
+    <h2>See it in use</h2>
+  </div>
+  <div class="shots">
+    <div class="shots-col phone-col">
+      <h3>On your phone</h3>
+      <div class="shots-row" data-shots="android" data-from="1" data-count="2"></div>
+    </div>
+    <div class="shots-col pc-col">
+      <h3>On your laptop</h3>
+      <div class="shots-row" data-shots="pc" data-from="3" data-count="2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section id="demo" class="wrap sect">
+  <div class="sect-head">
+    <h2>Watch it work</h2>
+  </div>
+  <div class="videos">
+    <figure class="vid phone" data-video="android-demo">
+      <div class="vbox"></div>
+      <figcaption>Sending a photo from the phone and receiving text from the laptop.</figcaption>
+    </figure>
+    <figure class="vid pc" data-video="pc-demo">
+      <div class="vbox"></div>
+      <figcaption>Pairing a phone and watching the bridge carry a file across.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="wrap sect">
+  <div class="sect-head">
+    <h2>Help</h2>
+  </div>
+  <div class="faq">
+    <details>
+      <summary>Windows says “Windows protected your PC”</summary>
+      <p>Bifröst isn't signed with a paid publisher certificate yet, so SmartScreen warns about every new download. Choose <b>More info</b>, then <b>Run anyway</b>. The full source is in the Bifrost-pc repository if you want to check it first.</p>
+    </details>
+    <details>
+      <summary>Android blocks the install</summary>
+      <p>Open the downloaded APK. When Android asks, allow installs from your browser or file manager for this one time, then open the file again. You can switch that permission off afterwards.</p>
+    </details>
+    <details>
+      <summary>My browser warns about the laptop's certificate</summary>
+      <p>Bifröst makes its own security certificate, so a browser sees it as unknown. The Android app doesn't show this warning: it remembers your laptop's certificate when you pair and only trusts that one.</p>
+    </details>
+    <details>
+      <summary>The phone can't find the laptop</summary>
+      <p>Check that both are on the same Wi-Fi network and that Bifröst is running on the laptop. If Windows Firewall asks, allow Bifröst on <b>Private networks</b>. If your laptop's address changed, pair again from the Settings screen.</p>
+    </details>
+    <details>
+      <summary>Does it use the internet?</summary>
+      <p>No. Everything stays on your local network. This website only reads public release information from GitHub to show the latest version.</p>
+    </details>
+    <details>
+      <summary>Where do received files go on the phone?</summary>
+      <p>Into your Downloads folder, inside a folder called Bifrost. Tap Open next to a file in the Arrived list to view it.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ STAR ============ -->
+<section class="wrap sect star-sect">
+  <div class="panel star-panel">
+    <h2>Enjoying Bifröst?</h2>
+    <p>A star helps other people find it. Both apps live in their own repository.</p>
+    <div class="star-row">
+      <a class="btn ghost" data-star="android" href="https://github.com/vaujx/Bifrost-android" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span>Star Bifrost-android</span><b data-count>·</b>
+      </a>
+      <a class="btn ghost" data-star="pc" href="https://github.com/vaujx/Bifrost-pc" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span>Star Bifrost-pc</span><b data-count>·</b>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-strip"><span class="hair"></span><span class="rune-row" id="footRunes" aria-hidden="true"></span><span class="hair"></span></div>
+    <div class="foot-cols">
+      <p>Bifröst is free and open source, made by <a href="https://github.com/vaujx" target="_blank" rel="noopener">vaujx</a>.</p>
+      <p>
+        <a href="https://github.com/vaujx/Bifrost-android" target="_blank" rel="noopener">Bifrost-android</a>
+        <a href="https://github.com/vaujx/Bifrost-pc" target="_blank" rel="noopener">Bifrost-pc</a>
+        <a href="https://github.com/vaujx/Bifrost" target="_blank" rel="noopener">This website</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="Screenshot"><img alt=""><button class="x" aria-label="Close">×</button></dialog>
+
+<noscript><p class="wrap fine">Turn on JavaScript to see the latest version numbers. You can always download from the <a href="https://github.com/vaujx/Bifrost-android/releases/latest">Android</a> and <a href="https://github.com/vaujx/Bifrost-pc/releases/latest">Windows</a> release pages.</p></noscript>
+
+<script src="js/main.js"></script>
+</body>
+</html>
